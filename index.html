@@ -20,7 +20,8 @@ h2{font-size:.95rem;color:var(--mute);margin:1.75rem 0 .25rem}
 .f{display:block;margin-top:.6rem;padding:.9rem 2.5rem .9rem 1.1rem;position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 6px 18px rgba(40,30,110,.08);color:var(--mute);text-decoration:none;font-size:.85rem}
 .f::after{content:"\203A";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.5rem}
 .f b{display:flex;justify-content:space-between;gap:.75rem;color:var(--ink);font-size:1rem}
-.f:hover{border-color:var(--gold)}
+.f{transition:transform .15s}
+.f:hover,.f:active{transform:translateY(-4px)}
 a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .f{border:0;color:#1d1d33;background:#ffd23f}
 .f b{color:#1d1d33}
@@ -41,7 +42,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .f:nth-of-type(6){--t:#ffa862}
 .f:nth-of-type(7){--t:#b5e655}
 .f:nth-of-type(8){--t:#ff9de2}
-.w{display:block;text-align:center;margin-top:2rem;padding:.95rem;border-radius:99px;background:var(--brand);color:#fff;text-decoration:none;font-weight:800}
+.w{display:block;text-align:center;margin-top:2rem;padding:.9rem;border-radius:14px;border:2px solid var(--ink);color:var(--ink);text-decoration:none}
 </style>
 </head>
 <body>
