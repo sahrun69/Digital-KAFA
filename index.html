@@ -65,6 +65,14 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 <a class="f" data-type="Borang PDF" href="https://drive.google.com/uc?export=download&amp;id=1sFT9EVwwoQisbX_5vHmz7Cbf_2Ja0jqI" target="_blank" rel="noopener"><b><span>Borang CTR</span></b>Muat turun dan isi maklumat terus dalam PDF.</a>
 <a class="f" data-type="Borang PDF" href="https://drive.google.com/uc?export=download&amp;id=16uuZQq8_SXEMjXd4MeZ7Xk8oWYYnGfxZ" target="_blank" rel="noopener"><b><span>Borang CTE</span></b>Muat turun dan isi maklumat terus dalam PDF.</a>
 <a class="w" href="https://chat.whatsapp.com/FFqA92yEyCD7g1AGmrKZvR" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-5px;margin-right:.5rem"><path d="M4 4h16v12H10l-6 4z"/></svg>Sertai Kumpulan WhatsApp</a>
+<p style="text-align:center">Jumlah pelawat: <span id="pelawat">-</span></p>
+<script data-goatcounter="https://kafadigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+fetch('https://kafadigital.goatcounter.com/counter/TOTAL.json')
+  .then(function(r){return r.json()})
+  .then(function(d){document.getElementById('pelawat').textContent=d.count})
+  .catch(function(){});
+</script>
 </main>
 </body>
 </html>
